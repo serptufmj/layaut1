@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+ 
+}
+ 
+.Container {
+    display: grid;
+    grid-template-columns: 150px 1fr 150px;
+    grid-template-rows: 90px 90px 1fr 90px;
+    grid-template-areas: 
+        "Header Header Header"
+        "L1 Body R1"
+        "L2 Body R1"
+        "Footer Footer Footer"
+
+    ;
+    gap: 5px;
+    padding: 5px;
+    height: 100vh;
+ 
+ 
+}
+ 
+.item {
+    background-color: gray;
+    font-size: medium;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.Header{
+    grid-area: Header;
+}
+
+.L1{
+    grid-area: L1;
+}
+
+.L2{
+    grid-area: L2;
+}
+
+.Body{
+    grid-area: Body;
+}
+
+.R1{
+    grid-area: R1;
+}
+
+.Footer{
+    grid-area: Footer;
+}
+
+
+ 
